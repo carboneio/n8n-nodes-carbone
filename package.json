@@ -71,7 +71,7 @@
     "strict": true
   },
   "devDependencies": {
-    "@n8n/node-cli": "^0.57.3",
+    "@n8n/node-cli": "^1.7.4",
     "@types/node": "^26.6.6",
     "@vitest/coverage-v8": "^5.1.0",
     "eslint": "^10.15.0",
